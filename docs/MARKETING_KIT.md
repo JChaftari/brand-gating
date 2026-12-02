@@ -161,11 +161,38 @@ Pace: 3–5 a day in the first week, then about 10, each one personalized
 
 ### 3b. One follow-up (5–7 days later, same thread)
 
-> Hi [first name], just bringing this back up once. If per-brand discounts
-> for your wholesale customers would help, just reply and we'll walk you
-> through setup by email. If not, no problem, and we won't follow up again.
+Three wordings; rotate them so no two follow-ups in a day read the same.
+Greet the store by name ("Hi [Store name] team,", never "Hi there"), and use
+the same word for their customers as the first email did (wholesale
+customers, trade customers, dealers, stockists...). No links, and no "free"
+(the first email already said it).
+
+> **A.** Hi [Store name] team,
 >
+> Following up once on the note below. If per-brand discounts for your
+> [customers] would save you time, just reply and we'll help you set it up
+> by email.
+
+> **B.** Hi [Store name] team,
+>
+> Just checking this reached the right person. If your [customers] get
+> different discounts on different brands, Vendtier can apply them at
+> checkout for you. Reply and we'll walk you through setup by email.
+
+> **C.** Hi [Store name] team,
+>
+> One last note from us on this. If different discounts per brand for your
+> [customers] would be useful, reply and we'll help you get set up by email.
+> Otherwise, no need to reply.
+
+Every follow-up ends with the full sign-off, address included (commercial
+email needs a postal address in each message):
+
 > The Vendtier team
+> Chaftari Development · Bakhaaze Building, Kaslik Main Street, Sarba, Jounieh, Lebanon
+> If this isn't relevant, reply "no" and we won't write again.
+
+Send follow-ups over two or three days rather than all at once.
 
 ### 3c. Short version for Instagram, LinkedIn or a contact form
 
