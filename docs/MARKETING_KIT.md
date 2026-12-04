@@ -150,14 +150,20 @@ Pace: 3–5 a day in the first week, then about 10, each one personalized
 > It takes about 5 minutes to set up and is free for up to two brands.
 > Premium ($19.99 a month) adds unlimited brands and discounts by customer
 > tag, so every [dealer/salon/stockist] you tag, say, [gold-dealer] gets the
-> same brand discounts at once. If you'd like a hand, just reply and we'll
-> walk you through it by email, or on a quick call if you prefer.
->
-> https://apps.shopify.com/vendtier-wholesale-by-brand
+> same brand discounts at once. You'll find it by searching "Vendtier" on
+> the Shopify App Store. If you'd like a hand, just reply and we'll walk you
+> through it by email, or on a quick call if you prefer.
 >
 > The Vendtier team
 > Chaftari Development · [postal address]
 > If this isn't relevant, reply "no" and we won't write again.
+
+No link in outreach emails (changed 4 December 2026). Drafts made through the
+Gmail connector have every link rewritten into a `google.com/url?…` redirect
+that expires after a day; after that, recipients who click see a Google
+"redirect notice" page instead of the App Store. Naming the listing avoids it,
+and a link-free first email is also gentler on spam filters. If you write an
+email by hand in Gmail, a normal link is fine.
 
 ### 3b. One follow-up (5–7 days later, same thread)
 
